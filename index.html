@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — John Kendric</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #1f272c;
+      --panel: #2b3338;
+      --muted: #98a0a6;
+      --accent: #00e0ff;
+      --accent-2: #00bcd4;
+      --card: #2f3840;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      --max-width: 1200px;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: #e9eef2;
+      display:flex;
+      justify-content:center;
+      padding:24px 16px;
+    }
+    .wrap{width:100%;max-width:var(--max-width);}
+    header {
+      display:flex;justify-content:space-between;align-items:center;
+      margin-bottom:30px;
+    }
+    nav ul{display:flex;gap:20px;list-style:none}
+    nav a{text-decoration:none;color:var(--muted);}
+    nav a.active{color:var(--accent)}
+    /* Hero */
+    .hero {
+      display:grid;grid-template-columns:1fr;gap:30px;align-items:center;
+      background:#232b31;padding:40px;border-radius:20px;box-shadow:var(--shadow);
+      margin-bottom:50px;
+    }
+    .hero-left h5{color:var(--muted);margin-bottom:8px;}
+    .hero-left h1{font-size:2.4rem;margin-bottom:8px;}
+    .hero-left h3{color:var(--accent);margin-bottom:16px;}
+    .hero-left p{color:var(--muted);margin-bottom:18px;}
+    .socials{display:flex;gap:14px;margin-bottom:20px;}
+    .socials img{width:36px;height:36px;border-radius:50%;transition:transform .3s;}
+    .socials img:hover{transform:translateY(-4px);}
+    .btn{display:inline-block;padding:10px 20px;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:30px;color:#042026;text-decoration:none;font-weight:700;}
+    .hero-right{display:flex;justify-content:center;}
+    .hex{width:220px;height:250px;clip-path:polygon(50% 0%,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);background:linear-gradient(180deg,#00d8ff,#00acc1);padding:6px;}
+    .hex img{width:100%;height:100%;object-fit:cover;clip-path:inherit;}
+    /* Services */
+    .section-title{text-align:center;margin:40px 0 24px;}
+    .section-title span{color:var(--accent);}
+    .services{display:grid;grid-template-columns:1fr;gap:20px;margin-bottom:50px;}
+    .card{background:var(--card);padding:20px;border-radius:14px;text-align:center;}
+    .card img{width:60px;height:60px;margin-bottom:12px;}
+    .card h3{margin-bottom:10px;}
+    .card p{color:var(--muted);font-size:.95rem;margin-bottom:14px;}
+    .card a{background:var(--accent);color:#042026;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:600;}
+    /* Projects */
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-bottom:50px;}
+    .proj-item img{width:100%;border-radius:10px;}
+    /* Contact */
+    .contact{background:var(--card);padding:30px;border-radius:14px;}
+    .contact form{display:grid;gap:12px;}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+    input,textarea{background:#2b3338;border:none;border-radius:8px;padding:12px;color:#e9eef2;}
+    textarea{min-height:120px;}
+    button{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#042026;padding:10px 20px;border:none;border-radius:30px;font-weight:700;cursor:pointer;}
+    footer{text-align:center;color:var(--muted);margin-top:20px;font-size:.9rem;}
+    @media(min-width:900px){
+      .hero{grid-template-columns:1fr 350px;}
+      .services{grid-template-columns:repeat(3,1fr);}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Portfolio</div>
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="hero">
+      <div class="hero-left">
+        <h5>Hello It's Me</h5>
+        <h1>John Kendric</h1>
+        <h3>And I'm a Frontend Developer</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae nulla libero labore exercitationem.</p>
+        <div class="socials">
+          <a href="#"><img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram"></a>
+          <a href="#"><img src="https://img.icons8.com/fluency/48/facebook-new.png" alt="Facebook"></a>
+          <a href="#"><img src="https://img.icons8.com/fluency/48/twitter.png" alt="Twitter"></a>
+          <a href="#"><img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn"></a>
+        </div>
+        <a href="#" class="btn">Download CV</a>
+      </div>
+      <div class="hero-right">
+        <div class="hex">
+          <img src="./1d68639bfc06c716426b7e4ff485c1692da1b78c.png" alt="Portrait">
+        </div>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>Our <span>Services</span></h2>
+    </div>
+
+    <section class="services">
+      <div class="card">
+        <img src="https://img.icons8.com/fluency/96/source-code.png" alt="Web Dev">
+        <h3>Web Development</h3>
+        <p>Создание быстрых и адаптивных сайтов с современными технологиями.</p>
+        <a href="#">Read More</a>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/fluency/96/paint-palette.png" alt="Design">
+        <h3>Graphic Design</h3>
+        <p>Разработка логотипов, макетов и графических решений для бренда.</p>
+        <a href="#">Read More</a>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/fluency/96/marketing.png" alt="Marketing">
+        <h3>Digital Marketing</h3>
+        <p>Продвижение, SEO и рекламные кампании для роста вашего бизнеса.</p>
+        <a href="#">Read More</a>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>Latest <span>Project</span></h2>
+    </div>
+    <section class="projects">
+      <div class="proj-item"><img src="./3909feebacb12e7b1504214f53b93c0555f550db.jpg" alt=""></div>
+      <div class="proj-item"><img src="./3909feebacb12e7b1504214f53b93c0555f550db.jpg" alt=""></div>
+      <div class="proj-item"><img src="./3909feebacb12e7b1504214f53b93c0555f550db.jpg" alt=""></div>
+      <div class="proj-item"><img src="./3909feebacb12e7b1504214f53b93c0555f550db.jpg" alt=""></div>
+      <div class="proj-item"><img src="./3909feebacb12e7b1504214f53b93c0555f550db.jpg" alt=""></div>
+      <div class="proj-item"><img src="./3909feebacb12e7b1504214f53b93c0555f550db.jpg" alt=""></div>
+    </section>
+
+    <div class="section-title">
+      <h2>Contact <span>Me!</span></h2>
+    </div>
+    <section class="contact">
+      <form>
+        <div class="row">
+          <input type="text" placeholder="Full Name">
+          <input type="email" placeholder="Email Address">
+        </div>
+        <div class="row">
+          <input type="text" placeholder="Mobile Number">
+          <input type="text" placeholder="Email Subject">
+        </div>
+        <textarea placeholder="Write your message..."></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>Copyright © 2025 Codehol | All Rights Reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
